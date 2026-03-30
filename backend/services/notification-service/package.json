@@ -1,0 +1,30 @@
+{
+  "name": "notification-service",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+   "scripts": {
+    "dev": "node --watch src/server.js",
+    "build": "echo 'No build step needed for JS'",
+    "test": "echo 'Tests TBD'",
+    "prisma": "prisma"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.19.0",
+    "dotenv": "^16.0.3",
+    "nodemailer": "^6.9.4",
+    "web-push": "^3.6.3",
+    "twilio": "^4.14.1",
+    "amqplib": "^0.10.3",
+    "prisma": "^5.7.1",
+    "@prisma/client": "^5.7.1",
+    "redis": "^4.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
